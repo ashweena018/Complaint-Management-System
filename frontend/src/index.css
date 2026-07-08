@@ -1,0 +1,44 @@
+/* Global Styles */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  min-height:100vh;
+  background:#fff7ed;
+  color:#333;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+
+button,
+input,
+textarea,
+select{
+  font-family:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+table{
+  border-spacing:0;
+}
